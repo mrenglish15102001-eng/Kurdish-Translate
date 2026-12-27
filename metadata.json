@@ -1,0 +1,6 @@
+{
+  "name": "Kurdify — Multilingual Kurdish Translator & Dictionary",
+  "description": "AI-powered contextual translator and dictionary across Sorani, Kurmanji, Hawrami, Zazaki, Kalhuri, Luri, English, Persian, Arabic, and Turkish with pronunciation, IPA, OCR, and dialect comparisons.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kurdish Language — Multilingual Kurdish Translator & Practice</title>
+    <meta
+      name="description"
+      content="One Language Family. Many Voices. AI-powered contextual translator and dictionary across Sorani, Kurmanji, Hawrami, Zazaki, Kalhuri, Luri, English, Persian, Arabic, and Turkish."
+    />
+    <meta property="og:title" content="Kurdish Language — Multilingual Kurdish Translator & Practice" />
+    <meta
+      property="og:description"
+      content="One Language Family. Many Voices. Translate, pronounce, compare, and learn all Kurdish varieties alongside English, Persian, Arabic, and Turkish."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('kurdify_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F9FB] text-[#111827] dark:bg-[#0B0E14] dark:text-[#F3F4F6] antialiased selection:bg-[#009639]/20 selection:text-[#009639]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
